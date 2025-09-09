@@ -1,0 +1,1 @@
+Given a name S. Print "Hello, (name)" without parentheses.
